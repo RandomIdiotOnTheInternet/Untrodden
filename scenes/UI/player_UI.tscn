@@ -71,7 +71,7 @@ tracks/3/keys = {
 tracks/4/type = "value"
 tracks/4/imported = false
 tracks/4/enabled = true
-tracks/4/path = NodePath("TextBox/HBoxContainer/DialogueText:visible")
+tracks/4/path = NodePath("TextBox/HBoxContainer/DialogueAlignment/DialogueText:visible")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
@@ -628,7 +628,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="PlayerPortrait" type="TextureRect" parent="TextBox/HBoxContainer" unique_id=1298528244]
+[node name="LeftPortrait" type="TextureRect" parent="TextBox/HBoxContainer" unique_id=1298528244]
 material = ExtResource("7_idcah")
 custom_minimum_size = Vector2(150, 0)
 layout_mode = 2
@@ -636,10 +636,15 @@ texture = ExtResource("9_idcah")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="DialogueText" parent="TextBox/HBoxContainer" unique_id=1417559360 instance=ExtResource("7_b10my")]
+[node name="DialogueAlignment" type="HBoxContainer" parent="TextBox/HBoxContainer" unique_id=2069846975]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+
+[node name="DialogueText" parent="TextBox/HBoxContainer/DialogueAlignment" unique_id=1417559360 instance=ExtResource("7_b10my")]
 unique_name_in_owner = true
 material = ExtResource("7_idcah")
-custom_minimum_size = Vector2(600, 170)
+custom_minimum_size = Vector2(530, 0)
 layout_mode = 2
 theme_override_constants/line_separation = 3
 theme_override_fonts/normal_font = ExtResource("7_u1io5")
@@ -648,7 +653,7 @@ text = "Hello. This is a [rainbow speed=0.2]test[/rainbow]. How are you doing to
 horizontal_alignment = 0
 stream = ExtResource("7_lqkh1")
 
-[node name="OtherPortrait" type="TextureRect" parent="TextBox/HBoxContainer" unique_id=978073088]
+[node name="RightPortrait" type="TextureRect" parent="TextBox/HBoxContainer" unique_id=978073088]
 material = ExtResource("7_idcah")
 custom_minimum_size = Vector2(150, 0)
 layout_mode = 2
@@ -781,4 +786,4 @@ layout_mode = 2
 [connection signal="decision_made" from="TextBox/DecisionContainer/Decision1" to="." method="_on_decision_made"]
 [connection signal="decision_made" from="TextBox/DecisionContainer/Decision2" to="." method="_on_decision_made"]
 [connection signal="decision_made" from="TextBox/DecisionContainer/Decision3" to="." method="_on_decision_made"]
-[connection signal="finishedRevealing" from="TextBox/HBoxContainer/DialogueText" to="TextBox" method="_on_finished_revealing"]
+[connection signal="finishedRevealing" from="TextBox/HBoxContainer/DialogueAlignment/DialogueText" to="TextBox" method="_on_finished_revealing"]

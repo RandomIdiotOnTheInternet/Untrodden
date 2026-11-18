@@ -7,7 +7,6 @@
 [ext_resource type="ArrayMesh" uid="uid://uwj1h0qvme6l" path="res://vox/furniture/door.vox" id="4_jd5r1"]
 [ext_resource type="PackedScene" uid="uid://3k7wrey2qf4g" path="res://scenes/characters/cash_register.tscn" id="4_rss1d"]
 [ext_resource type="PackedScene" uid="uid://dw2i0vkqcdu47" path="res://scenes/tool/interaction_point.tscn" id="5_0m3gm"]
-[ext_resource type="Texture2D" uid="uid://dueqcfctitmfd" path="res://assets/images/portraits/player/player_angry.png" id="6_bp3yq"]
 [ext_resource type="PackedScene" uid="uid://ddsthje72cbdv" path="res://scenes/tool/story_point.tscn" id="6_t1dts"]
 [ext_resource type="Script" uid="uid://bchmrinehxpk5" path="res://resources/custom_resources/story_action.gd" id="7_fx82s"]
 [ext_resource type="Script" uid="uid://bbjbc8ebh4u8e" path="res://scripts/tool/data_holder.gd" id="7_u1u1j"]
@@ -17,9 +16,14 @@
 [ext_resource type="AudioStream" uid="uid://b1gyedgldb3c" path="res://sounds/sfx/talking_sounds/male_standard_2.ogg" id="9_u1u1j"]
 [ext_resource type="Texture2D" uid="uid://d1rqevyy3mvoh" path="res://assets/images/portraits/player/player_thinking.png" id="10_3cmkc"]
 [ext_resource type="Script" uid="uid://c1irdit10ydy4" path="res://scripts/tool/dialogue.gd" id="10_pgq6v"]
+[ext_resource type="Resource" uid="uid://wgjnqdxcewds" path="res://resources/custom_resources/portraits/george/george_annoyed.tres" id="11_2qsqa"]
 [ext_resource type="AudioStream" uid="uid://c5xf52va5nwht" path="res://sounds/sfx/talking_sounds/quick_3.ogg" id="11_bp3yq"]
 [ext_resource type="Resource" uid="uid://d0f3ehpbvqip0" path="res://resources/custom_resources/story/day_1/decision_order_food.tres" id="11_u1u1j"]
+[ext_resource type="Resource" uid="uid://c67x30m41srou" path="res://resources/custom_resources/portraits/george/george_thinking.tres" id="12_1tmqu"]
 [ext_resource type="Script" uid="uid://dmn52hjovsovi" path="res://scripts/tool/cutscene.gd" id="17_3n7kp"]
+[ext_resource type="Resource" uid="uid://dmao5o30tkk1c" path="res://resources/custom_resources/portraits/george/george_neutral.tres" id="20_d2grn"]
+[ext_resource type="Resource" uid="uid://d2hmxppg7wbum" path="res://resources/custom_resources/portraits/reggie/reggie_neutral.tres" id="21_pgyuc"]
+[ext_resource type="Resource" uid="uid://detr2rayhog84" path="res://resources/custom_resources/portraits/reggie/reggie_thinking.tres" id="23_705dq"]
 
 [sub_resource type="Animation" id="Animation_3cmkc"]
 resource_name = "RESET"
@@ -44,8 +48,8 @@ tracks/0/keys = {
 [sub_resource type="Resource" id="Resource_u1u1j"]
 script = ExtResource("10_pgq6v")
 text = "You [color=gray]*Yawwwn*[/color] you know me. Anything with caffiene?"
-left_portrait = ExtResource("6_bp3yq")
-right_portrait = ExtResource("10_3cmkc")
+left_portrait = ExtResource("11_2qsqa")
+right_portrait = ExtResource("23_705dq")
 text_sound = ExtResource("9_u1u1j")
 metadata/_custom_type_script = "uid://c1irdit10ydy4"
 
@@ -59,8 +63,7 @@ metadata/_custom_type_script = "uid://bbjbc8ebh4u8e"
 [sub_resource type="Resource" id="Resource_3n7kp"]
 script = ExtResource("10_pgq6v")
 text = "You know me. What's cheapest, Reggie?"
-left_portrait = ExtResource("6_bp3yq")
-right_portrait = ExtResource("7_yo2d7")
+left_portrait = ExtResource("11_2qsqa")
 text_sound = ExtResource("9_u1u1j")
 gate = SubResource("Resource_3cmkc")
 deeper_dialogue = SubResource("Resource_u1u1j")
@@ -69,7 +72,8 @@ metadata/_custom_type_script = "uid://c1irdit10ydy4"
 [sub_resource type="Resource" id="Resource_yo2d7"]
 script = ExtResource("10_pgq6v")
 text = "Hmm..."
-left_portrait = ExtResource("10_3cmkc")
+left_portrait = ExtResource("12_1tmqu")
+right_portrait = ExtResource("21_pgyuc")
 waits = false
 metadata/_custom_type_script = "uid://c1irdit10ydy4"
 
@@ -99,8 +103,7 @@ tracks/0/keys = {
 [sub_resource type="Resource" id="Resource_11pi6"]
 script = ExtResource("10_pgq6v")
 text = "The buttery fires, please, with extra butter and extra salt."
-left_portrait = ExtResource("7_yo2d7")
-right_portrait = ExtResource("9_bq3cf")
+left_portrait = ExtResource("20_d2grn")
 metadata/_custom_type_script = "uid://c1irdit10ydy4"
 
 [sub_resource type="Animation" id="Animation_3n7kp"]
@@ -165,20 +168,23 @@ resource_name = "RESET"
 [sub_resource type="Resource" id="Resource_0d2px"]
 script = ExtResource("10_pgq6v")
 text = "Hello, sir! What would you like today?"
-left_portrait = ExtResource("8_188y3")
-right_portrait = ExtResource("9_bq3cf")
+left_portrait = ExtResource("20_d2grn")
+right_portrait = ExtResource("21_pgyuc")
 text_sound = ExtResource("11_bp3yq")
 metadata/_custom_type_script = "uid://c1irdit10ydy4"
 
 [sub_resource type="Resource" id="Resource_bp3yq"]
 script = ExtResource("10_pgq6v")
 text = "According to my database, the cheapest foods for today are..."
+right_portrait = ExtResource("23_705dq")
 waits = false
 metadata/_custom_type_script = "uid://c1irdit10ydy4"
 
 [sub_resource type="Resource" id="Resource_atmah"]
 script = ExtResource("10_pgq6v")
 text = "...the X-butter fry tray, and the Saucey Special."
+left_portrait = ExtResource("20_d2grn")
+right_portrait = ExtResource("21_pgyuc")
 metadata/_custom_type_script = "uid://c1irdit10ydy4"
 
 [sub_resource type="Animation" id="Animation_yo2d7"]

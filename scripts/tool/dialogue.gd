@@ -2,8 +2,9 @@ extends Resource
 class_name Dialogue
 
 @export_multiline() var text : String
-@export var left_portrait : CompressedTexture2D
-@export var right_portrait : CompressedTexture2D
+@export var persona : Persona
+@export var left_portrait : Portrait
+@export var right_portrait : Portrait
 @export var text_sound : AudioStream
 @export var waits : bool = true
 @export var reset_text : bool = true

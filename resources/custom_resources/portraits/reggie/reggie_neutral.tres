@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Portrait" format=3 uid="uid://d2hmxppg7wbum"]
+
+[ext_resource type="Script" uid="uid://swvk5t38ktc7" path="res://scripts/tool/portrait.gd" id="1_m5yek"]
+[ext_resource type="Texture2D" uid="uid://hgognsse1pbq" path="res://assets/images/portraits/player/player_neutral.png" id="1_sek7u"]
+
+[resource]
+script = ExtResource("1_m5yek")
+default_image = ExtResource("1_sek7u")
+metadata/_custom_type_script = "uid://swvk5t38ktc7"

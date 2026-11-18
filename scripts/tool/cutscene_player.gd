@@ -126,7 +126,7 @@ func new_dialogue(dialogue : Dialogue, swap_focus : bool = true):
 		cutscene_pause()
 		
 		# This is for default alignment
-		if dialogue.horizontal_alignment == -1 and Global.player_ui.text_box.horizontal_alignment == -1:
+		if dialogue.horizontal_alignment == -1:
 			if is_in_group("player"):
 				dialogue.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
 			else:

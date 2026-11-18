@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="Portrait" format=3 uid="uid://de3x5xnyt4d01"]
+
+[ext_resource type="Script" uid="uid://swvk5t38ktc7" path="res://scripts/tool/portrait.gd" id="1_m06bw"]
+
+[resource]
+script = ExtResource("1_m06bw")
+metadata/_custom_type_script = "uid://swvk5t38ktc7"
