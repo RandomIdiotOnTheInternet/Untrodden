@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Persona" format=3 uid="uid://cwmhidraxdr6e"]
+
+[ext_resource type="FontFile" uid="uid://58iqc2m2sk51" path="res://resources/fonts/PixelOperator-Bold.ttf" id="1_7a2y0"]
+[ext_resource type="Script" uid="uid://7i8v0sajdnu0" path="res://scripts/tool/persona.gd" id="1_21w1i"]
+
+[resource]
+script = ExtResource("1_21w1i")
+name = "Plesura"
+font = ExtResource("1_7a2y0")
+metadata/_custom_type_script = "uid://7i8v0sajdnu0"

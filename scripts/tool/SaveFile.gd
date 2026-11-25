@@ -18,3 +18,4 @@ class_name SaveFile
 @export var known_bmail_addresses : Array[StringName]
 @export var current_bmails : Array[BmailData] = [load("res://resources/custom_resources/story/bmails/Day 1/bmail_rage.tres")]
 @export var future_incoming_bmails : Array[BmailData]
+@export var known_people : Array[Persona] = []

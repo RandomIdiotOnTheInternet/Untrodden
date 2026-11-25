@@ -5,11 +5,10 @@ class_name Dialogue
 @export var persona : Persona
 @export var left_portrait : Portrait
 @export var right_portrait : Portrait
-@export var text_sound : AudioStream
 @export var waits : bool = true
 @export var reset_text : bool = true
 # A value of -1 meats that the alignment should be unchanged.
-@export_enum("No Change:-1", "Left:0", "Center:1", "Right:2") var horizontal_alignment : int = -1
+@export_enum("No Change:-1", "Left:0", "Center:1", "Right:2") var alignment_override : int = -1
 
 @export_group("Revealing Modifiers")
 @export var reveal_speed_modifier : float = 1.0

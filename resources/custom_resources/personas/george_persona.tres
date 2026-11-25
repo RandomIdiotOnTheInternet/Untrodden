@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Persona" format=3 uid="uid://d3aaexr5gnka7"]
+
+[ext_resource type="Script" uid="uid://7i8v0sajdnu0" path="res://scripts/tool/persona.gd" id="1_ciyt8"]
+[ext_resource type="FontFile" uid="uid://58iqc2m2sk51" path="res://resources/fonts/PixelOperator-Bold.ttf" id="1_hitxh"]
+[ext_resource type="Resource" uid="uid://dmao5o30tkk1c" path="res://resources/custom_resources/portraits/george/george_neutral.tres" id="2_fl2n0"]
+[ext_resource type="AudioStream" uid="uid://b1gyedgldb3c" path="res://sounds/sfx/talking_sounds/male_standard_2.ogg" id="3_7dhpw"]
+
+[resource]
+script = ExtResource("1_ciyt8")
+name = "George"
+font = ExtResource("1_hitxh")
+text_sound = ExtResource("3_7dhpw")
+portrait = ExtResource("2_fl2n0")
+horizontal_alignment = 0
+metadata/_custom_type_script = "uid://7i8v0sajdnu0"

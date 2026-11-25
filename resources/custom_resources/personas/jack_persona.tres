@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Persona" format=3 uid="uid://c7vkcixtk0tuj"]
+
+[ext_resource type="Script" uid="uid://7i8v0sajdnu0" path="res://scripts/tool/persona.gd" id="1_ygbus"]
+
+[resource]
+script = ExtResource("1_ygbus")
+name = "Jack"
+relationship_level = -2.5
+metadata/_custom_type_script = "uid://7i8v0sajdnu0"

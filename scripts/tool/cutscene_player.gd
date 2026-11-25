@@ -125,13 +125,6 @@ func new_dialogue(dialogue : Dialogue, swap_focus : bool = true):
 		emit_signal("dialogue_started")
 		cutscene_pause()
 		
-		# This is for default alignment
-		if dialogue.horizontal_alignment == -1:
-			if is_in_group("player"):
-				dialogue.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
-			else:
-				dialogue.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
-		
 		if swap_focus and connected_cutscene_player:
 			ready_to_swap = true
 		dialogue.apply_self()

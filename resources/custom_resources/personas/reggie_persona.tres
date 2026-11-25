@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Persona" format=3 uid="uid://bupdv5bdn6q7i"]
+
+[ext_resource type="Script" uid="uid://7i8v0sajdnu0" path="res://scripts/tool/persona.gd" id="1_cvntk"]
+[ext_resource type="FontFile" uid="uid://pxknnf6pdm7v" path="res://resources/fonts/PixelOperator.ttf" id="1_ssj0s"]
+[ext_resource type="Resource" uid="uid://d2hmxppg7wbum" path="res://resources/custom_resources/portraits/reggie/reggie_neutral.tres" id="2_a0rys"]
+[ext_resource type="AudioStream" uid="uid://bvbpvg0in6vc" path="res://sounds/sfx/talking_sounds/quick_4.ogg" id="3_qv0hu"]
+
+[resource]
+script = ExtResource("1_cvntk")
+name = "Reggie"
+font = ExtResource("1_ssj0s")
+text_sound = ExtResource("3_qv0hu")
+portrait = ExtResource("2_a0rys")
+metadata/_custom_type_script = "uid://7i8v0sajdnu0"
