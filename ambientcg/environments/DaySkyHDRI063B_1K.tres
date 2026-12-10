@@ -4,7 +4,7 @@
 
 [sub_resource type="PanoramaSkyMaterial" id="acg_7nyh5f96"]
 panorama = ExtResource("1_gpmlx")
-energy_multiplier = 0.5
+energy_multiplier = 0.75
 
 [resource]
 sky_material = SubResource("acg_7nyh5f96")

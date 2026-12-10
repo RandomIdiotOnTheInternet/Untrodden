@@ -5,6 +5,8 @@ signal decision_made(option_picked : DecisionOption)
 @export var my_option : DecisionOption
 @onready var button_label = %ButtonLabel # Used in player_ui
 
+var hovered : bool = false
+
 func new_decision(decision_option : DecisionOption):
 	button_label.text = decision_option.decision_description
 	my_option = decision_option
@@ -39,20 +41,15 @@ func _on_pressed():
 		print("Applied new option")
 		my_option = my_option.deeper_option
 
-
+# These functions aren't working yet...
 func _on_mouse_entered():
 	if len(%ReasoningText.text) > 0:
-		$ReasoningPanel.show()
-
+		if not $ReasoningPanel.visible:
+			$AnimationPlayer.play("reasoning_fade_in")
+		$GraceTimer.stop()
 
 func _on_mouse_exited():
-	$ReasoningPanel.hide()
+	$GraceTimer.start()
 
-
-func _on_reasoning_panel_mouse_entered():
-	if len(%ReasoningText.text) > 0:
-		$ReasoningPanel.show()
-
-
-func _on_reasoning_panel_mouse_exited():
-	$ReasoningPanel.hide()
+func _on_grace_timer_timeout():
+	$AnimationPlayer.play("reasoning_fade_out")

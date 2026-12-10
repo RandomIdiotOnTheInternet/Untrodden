@@ -6,6 +6,6 @@
 shader = ExtResource("1_titx5")
 shader_parameter/interval = 0.25
 shader_parameter/timeDelay = 0.0
-shader_parameter/intensityX = 0.5
+shader_parameter/intensityX = 0.0
 shader_parameter/intensityY = 0.5
 shader_parameter/seed = 42.0

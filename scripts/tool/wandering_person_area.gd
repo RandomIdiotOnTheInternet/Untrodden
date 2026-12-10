@@ -1,5 +1,7 @@
 extends Area3D
 
+## 11/26/2026 NOTE - DEPRECIATED, currently not is use and probably will be removed soon.
+
 var person : Node
 
 func _on_person_entered_area(area):

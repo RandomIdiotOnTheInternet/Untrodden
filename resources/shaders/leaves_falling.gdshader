@@ -152,9 +152,9 @@ void start() {
 		float r = pow(w, 1.0 / 3.0);
 
 		vec3 dir = vec3(
-		    sin(phi) * cos(theta),
-		    sin(phi) * sin(theta),
-		    cos(phi)
+			sin(phi) * cos(theta),
+			sin(phi) * sin(theta),
+			cos(phi)
 		);
 
 		TRANSFORM[3].xyz = dir * r * sphere_emit_size;
@@ -203,8 +203,8 @@ void process() {
 	VELOCITY += normalize(-TRANSFORM[2].xyz) * DELTA * current_forward_speed;	
 	VELOCITY += normalize(wind_direction.xyz) * DELTA * current_wind_speed;
 #if USE_VORTEX	
-    VELOCITY -= vortex_radial * vortex_force.x * DELTA;	
-    VELOCITY += vortex_tangent * vortex_force.y * DELTA;	
+	VELOCITY -= vortex_radial * vortex_force.x * DELTA;	
+	VELOCITY += vortex_tangent * vortex_force.y * DELTA;	
 #endif
 	VELOCITY *= 1.0 - vel_damping * DELTA;
 

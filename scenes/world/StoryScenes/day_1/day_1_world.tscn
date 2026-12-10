@@ -10,7 +10,6 @@
 [ext_resource type="Texture2D" uid="uid://hgognsse1pbq" path="res://assets/images/portraits/player/player_neutral.png" id="6_14ggf"]
 [ext_resource type="Resource" uid="uid://drmfv0i73rsw1" path="res://resources/custom_resources/meshes/legs_fatties.tres" id="6_q7xtl"]
 [ext_resource type="Script" uid="uid://c1irdit10ydy4" path="res://scripts/tool/dialogue.gd" id="7_43a74"]
-[ext_resource type="AudioStream" uid="uid://b1gyedgldb3c" path="res://sounds/sfx/talking_sounds/male_standard_2.ogg" id="8_244us"]
 [ext_resource type="Script" uid="uid://bchmrinehxpk5" path="res://resources/custom_resources/story_action.gd" id="10_8fmd8"]
 [ext_resource type="PackedScene" uid="uid://ddsthje72cbdv" path="res://scenes/tool/story_point.tscn" id="13_14ggf"]
 
@@ -23,7 +22,6 @@ metadata/_custom_type_script = "uid://dmn52hjovsovi"
 script = ExtResource("7_43a74")
 text = "Welp. Back to fatties I go..."
 left_portrait = ExtResource("6_14ggf")
-text_sound = ExtResource("8_244us")
 metadata/_custom_type_script = "uid://c1irdit10ydy4"
 
 [sub_resource type="Animation" id="Animation_1oco5"]
